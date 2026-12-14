@@ -17,6 +17,6 @@
 | P3.0   | Integrações autorizadas               | Authorized integrations          |
 | P3.1   | Primeiro cliente pagante              | First paying customer            |
 
-P0.3 em diante são intenções de produto, sujeitas a validação.
+O fluxo demonstrativo da P0.3 está disponível para revisão. A partir da P0.4, os itens são intenções de produto sujeitas a validação. [P0.3](P03.md)
 
-P0.3 and later are product intentions subject to validation.
+The P0.3 demonstration flow is under review. Items from P0.4 onward are product intentions subject to validation. [P0.3](P03.md#english)

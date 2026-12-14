@@ -1,12 +1,12 @@
 # Qualidade verificada / Verified quality
 
-| Verificação / Check                            | P0.1 reexecutada / Rerun |  P0.2 validada / Verified |
-| ---------------------------------------------- | -----------------------: | ------------------------: |
-| Testes unitários Vitest / Vitest unit tests    |                       17 |                        23 |
-| Casos Playwright / Playwright cases            |                       16 |                        45 |
-| Navegadores / Browser engines                  |                 Chromium | Chromium, Firefox, WebKit |
-| Larguras verificadas / Checked viewport widths |                        6 |                         8 |
-| Build, ESLint, TypeScript, Prettier            |       Aprovados / Passed |        Aprovados / Passed |
+| Verificação / Check                            | P0.1 reexecutada / Rerun |  P0.2 validada / Verified |  P0.3 validada / Verified |
+| ---------------------------------------------- | -----------------------: | ------------------------: | ------------------------: |
+| Testes unitários Vitest / Vitest unit tests    |                       17 |                        23 |                        39 |
+| Casos Playwright / Playwright cases            |                       16 |                        45 |                        56 |
+| Navegadores / Browser engines                  |                 Chromium | Chromium, Firefox, WebKit | Chromium, Firefox, WebKit |
+| Larguras verificadas / Checked viewport widths |                        6 |                         8 |                         8 |
+| Build, ESLint, TypeScript, Prettier            |       Aprovados / Passed |        Aprovados / Passed |        Aprovados / Passed |
 
 ## Português
 
@@ -16,7 +16,9 @@
 
 O Lighthouse 13.8.0 mediu a home móvel em build de produção local. O LCP foi de 5,94 s na P0.1 e 2,11 s na P0.2. A pontuação de desempenho passou de 61 para 99. O dashboard desktop obteve 99 nas duas versões. São amostras de laboratório, com limitação simulada.
 
-O workflow do produto inclui instalação reproduzível, análise estática, build, Vitest e Playwright em três navegadores. A tabela registra a homologação local da P0.2. [Exemplos Playwright e Vitest](examples/README.md) · [Capturas comparativas](README.md#evolução-visual)
+Na P0.3, os 56 casos foram distribuídos entre Chromium (28), Firefox (14) e WebKit (14). A verificação incluiu oito larguras, varreduras axe nas telas novas em 390 e 1440 px e o fluxo da busca até a oportunidade. O workflow do produto inclui instalação reproduzível, análise estática, build, Vitest e Playwright. [Benchmark e evidências P0.3](P03.md) · [Exemplos Playwright e Vitest](examples/README.md)
+
+Nas duas amostras finais da P0.3, o LCP da home móvel ficou em 2,11 s. No painel desktop, o LCP variou de 0,76 a 3,61 s e o TBT ficou entre 34,5 e 40 ms. As medições usam o build local e o perfil simulado do Lighthouse.
 
 ## English
 
@@ -26,4 +28,6 @@ O workflow do produto inclui instalação reproduzível, análise estática, bui
 
 Lighthouse 13.8.0 tested the home page against a local production build under its mobile profile. LCP was 5.94 s in P0.1 and 2.11 s in P0.2. The performance score moved from 61 to 99. The desktop dashboard scored 99 in both versions. These are lab samples with simulated throttling.
 
-The application's CI configuration covers reproducible installation, static checks, a production build, Vitest, and Playwright across three browser engines. The table records the local P0.2 validation. [Playwright and Vitest examples](examples/README.md) · [Comparative screenshots](README.en.md#visual-evolution)
+P0.3 passed 56 cases across Chromium (28), Firefox (14), and WebKit (14). Validation covered eight widths, axe scans of new states at 390 and 1440 px, and the end-to-end journey from search to opportunity. The product workflow covers reproducible installation, static checks, a production build, Vitest, and Playwright. [P0.3 benchmark and evidence](P03.md#english) · [Playwright and Vitest examples](examples/README.md)
+
+In the two final P0.3 samples, mobile home LCP was 2.11 s. Desktop dashboard LCP ranged from 0.76 to 3.61 s, with TBT of 34.5–40 ms. Measurements used a local build and Lighthouse simulated profiles.

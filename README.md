@@ -1,6 +1,6 @@
 # ImobNext · Portfólio de produto e QA
 
-[English](README.en.md) · [Arquitetura](ARCHITECTURE.md) · [Qualidade](QUALITY.md) · [Roadmap](ROADMAP.md) · [Versões](RELEASES.md)
+[English](README.en.md) · [Arquitetura](ARCHITECTURE.md) · [Qualidade](QUALITY.md) · [Roadmap](ROADMAP.md) · [Versões](RELEASES.md) · [Demonstração P0.3](P03.md)
 
 ImobNext é um SaaS em desenvolvimento para pequenas e médias imobiliárias brasileiras. A demonstração conecta uma vitrine imobiliária White Label a um painel de operação, uma auditoria de anúncios e uma análise verificável da procura por locação.
 
@@ -9,6 +9,8 @@ Gestores de imobiliárias independentes precisam lidar com cadastros incompletos
 [![Vitrine Morada BH na versão demonstrativa](media/banner-morada-bh.webp)](media/inicio-desktop.png)
 
 **Homologação local da P0.2** · 23 testes unitários · 45 casos Playwright · Chromium, Firefox e WebKit
+
+A P0.3 liga a busca em português do **ImobSearch** às oportunidades do **ImobMatch** e à captação no **ImobDemand**. [Cenário guiado, evidências e benchmark](P03.md)
 
 ## Experiência entregue
 

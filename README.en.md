@@ -1,6 +1,6 @@
 # ImobNext · Product and QA portfolio
 
-[Português](README.md) · [Architecture](ARCHITECTURE.md) · [Quality](QUALITY.md) · [Roadmap](ROADMAP.md) · [Releases](RELEASES.md)
+[Português](README.md) · [Architecture](ARCHITECTURE.md) · [Quality](QUALITY.md) · [Roadmap](ROADMAP.md) · [Releases](RELEASES.md) · [P0.3 demo](P03.md#english)
 
 ImobNext is a B2B SaaS project for independent residential real estate agencies in Brazil. The demo connects a white-label property catalogue with an operations dashboard, listing quality checks, and traceable rental-demand analysis.
 
@@ -9,6 +9,8 @@ Smaller agencies need to spot missing listing data and understand what their cur
 [![Morada BH storefront in the demonstration release](media/banner-morada-bh.webp)](media/inicio-desktop.png)
 
 **P0.2 local validation** · 23 unit tests · 45 Playwright cases · Chromium, Firefox and WebKit
+
+P0.3 connects Portuguese-language **ImobSearch** with opportunity follow-up in **ImobMatch** and sourcing insights in **ImobDemand**. [Demo scenario, screenshots, and benchmark](P03.md#english)
 
 ## What the demo covers
 
