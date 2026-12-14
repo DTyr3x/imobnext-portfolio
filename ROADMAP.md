@@ -1,0 +1,22 @@
+# Roadmap público / Public roadmap
+
+| Marco  | Português                             | English                          |
+| ------ | ------------------------------------- | -------------------------------- |
+| P0.1   | Fundação da demonstração              | Demo foundation                  |
+| P0.2   | Homologação visual e funcional        | Visual and functional QA         |
+| P0.2.1 | Registro no GitHub e portfólio        | GitHub and portfolio             |
+| P0.3   | Busca e correspondência de requisitos | Search and requirements matching |
+| P0.4   | Inteligência comercial                | Commercial intelligence          |
+| P1.0   | Portal do proprietário                | Owner portal                     |
+| P1.1   | Portal do locatário                   | Tenant portal                    |
+| P1.2   | Assistente com IA e revisão humana    | AI assistant with human review   |
+| P1.3   | Validação da demonstração             | Commercial demo validation       |
+| P2.0   | Apresentação de piloto                | Pilot presentation               |
+| P2.1   | Validação de mercado                  | Market validation                |
+| P2.2   | Definição comercial do produto        | Commercial product definition    |
+| P3.0   | Integrações autorizadas               | Authorized integrations          |
+| P3.1   | Primeiro cliente pagante              | First paying customer            |
+
+P0.3 em diante são intenções de produto, sujeitas a validação.
+
+P0.3 and later are product intentions subject to validation.
