@@ -20,3 +20,7 @@
 O fluxo demonstrativo da P0.3 está disponível para revisão. A partir da P0.4, os itens são intenções de produto sujeitas a validação. [P0.3](P03.md)
 
 The P0.3 demonstration flow is under review. Items from P0.4 onward are product intentions subject to validation. [P0.3](P03.md#english)
+
+## P0.4 — ImobRadar
+
+[Fluxo demonstrativo, limites e evidências / Demonstration, limitations and evidence](P04.md).

@@ -31,3 +31,5 @@ Lighthouse 13.8.0 tested the home page against a local production build under it
 P0.3 passed 56 cases across Chromium (28), Firefox (14), and WebKit (14). Validation covered eight widths, axe scans of new states at 390 and 1440 px, and the end-to-end journey from search to opportunity. The product workflow covers reproducible installation, static checks, a production build, Vitest, and Playwright. [P0.3 benchmark and evidence](P03.md#english) · [Playwright and Vitest examples](examples/README.md)
 
 In the two final P0.3 samples, mobile home LCP was 2.11 s. Desktop dashboard LCP ranged from 0.76 to 3.61 s, with TBT of 34.5–40 ms. Measurements used a local build and Lighthouse simulated profiles.
+
+A P0.4 passou em 43 testes unitários e 62 testes de navegador, incluindo as novas verificações do ImobRadar. / P0.4 passed 43 unit tests and 62 browser tests, including the new ImobRadar checks. [P0.4](P04.md)

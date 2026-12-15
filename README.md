@@ -46,3 +46,5 @@ Dois desafios da P0.2 foram preservar o contexto da busca ao abrir um imóvel e 
 - **P0.2** homologou os fluxos e ampliou a cobertura. A apresentação pública contém documentação selecionada, evidências e exemplos independentes.
 
 Diego Rocha é o proprietário. Ele conduz o planejamento, a direção e os critérios de validação e homologação. O Codex participou da implementação e da execução técnica dos testes. O aceite estético permanece com o proprietário.
+
+[ImobRadar · P0.4](P04.md)
