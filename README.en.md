@@ -48,3 +48,5 @@ P0.2 addressed two practical challenges. It retained the search context when use
 Diego Rocha owns the project and leads planning, product direction, and the criteria for validation and acceptance. Codex assisted with implementation and technical test execution. Final visual acceptance belongs to the owner.
 
 [ImobRadar · P0.4](P04.md#english)
+
+[Commercial walkthrough · P0.5](P05.md#english)

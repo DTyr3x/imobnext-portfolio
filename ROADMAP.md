@@ -7,6 +7,7 @@
 | P0.2.1 | Registro no GitHub e portfólio        | GitHub and portfolio             |
 | P0.3   | Busca e correspondência de requisitos | Search and requirements matching |
 | P0.4   | Inteligência comercial                | Commercial intelligence          |
+| P0.5   | Demonstração comercial                | Commercial walkthrough           |
 | P1.0   | Portal do proprietário                | Owner portal                     |
 | P1.1   | Portal do locatário                   | Tenant portal                    |
 | P1.2   | Assistente com IA e revisão humana    | AI assistant with human review   |
@@ -17,9 +18,9 @@
 | P3.0   | Integrações autorizadas               | Authorized integrations          |
 | P3.1   | Primeiro cliente pagante              | First paying customer            |
 
-O fluxo demonstrativo da P0.3 está disponível para revisão. A partir da P0.4, os itens são intenções de produto sujeitas a validação. [P0.3](P03.md)
+O roteiro comercial conecta os recursos demonstráveis da P0.3 e da P0.4. Os marcos a partir da P1.0 são intenções de produto sujeitas a validação. [P0.5](P05.md)
 
-The P0.3 demonstration flow is under review. Items from P0.4 onward are product intentions subject to validation. [P0.3](P03.md#english)
+The commercial walkthrough connects the demonstrable features from P0.3 and P0.4. Milestones from P1.0 onward are product intentions subject to validation. [P0.5](P05.md#english)
 
 ## P0.4 — ImobRadar
 
