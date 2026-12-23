@@ -25,3 +25,7 @@ The commercial walkthrough connects the demonstrable features from P0.3 and P0.4
 ## P0.4 — ImobRadar
 
 [Fluxo demonstrativo, limites e evidências / Demonstration, limitations and evidence](P04.md).
+
+## P0.7 — ImobAudit
+
+Conferência financeira local com revisão humana. / Local financial checks with human review. [Estudo de caso / Case study](P07.md)
