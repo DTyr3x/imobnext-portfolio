@@ -29,3 +29,7 @@ The commercial walkthrough connects the demonstrable features from P0.3 and P0.4
 ## P0.7 — ImobAudit
 
 Conferência financeira local com revisão humana. / Local financial checks with human review. [Estudo de caso / Case study](P07.md)
+
+## P0.8 — ImobGuardian
+
+Monitoramento local de garantias locatícias. / Local monitoring of rental guarantees. [Estudo de caso / Case study](P08.md)
