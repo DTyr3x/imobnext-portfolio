@@ -9,8 +9,8 @@
 | P0.4   | Inteligência comercial                | Commercial intelligence          |
 | P0.5   | Demonstração comercial                | Commercial walkthrough           |
 | P1.0   | Diagnósticos e resultados             | Diagnostics and outcomes         |
-| P1.1   | Portal do locatário                   | Tenant portal                    |
-| P1.2   | Assistente com IA e revisão humana    | AI assistant with human review   |
+| P1.1   | Fundação SaaS local                   | Local SaaS foundation            |
+| P1.2   | Avaliação de integrações autorizadas  | Authorized integration review    |
 | P1.3   | Validação da demonstração             | Commercial demo validation       |
 | P2.0   | Apresentação de piloto                | Pilot presentation               |
 | P2.1   | Validação de mercado                  | Market validation                |
@@ -41,3 +41,7 @@ Rentabilidade da carteira e simulação financeira local. / Portfolio profitabil
 ## P1.0 — ImobIntelligence + ImobROI
 
 Central de ações e medição de resultados com dados fictícios. / Action queue and outcome measurement with fictional data. [Estudo de caso / Case study](P10.md)
+
+## P1.1 — ImobCore
+
+Acesso e isolamento de carteiras fictícias em ambiente local. / Authenticated access and isolation between fictional local workspaces. [Estudo de caso / Case study](P11.md)

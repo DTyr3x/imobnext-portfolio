@@ -57,3 +57,5 @@ Diego Rocha é o proprietário. Ele conduz o planejamento, a direção e os crit
 [ImobProfit · P0.9](P09.md)
 
 [ImobIntelligence e ImobROI · P1.0](P10.md)
+
+[ImobCore · P1.1](P11.md)
