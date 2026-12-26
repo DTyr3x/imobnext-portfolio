@@ -53,3 +53,5 @@ Diego Rocha owns the project and leads planning, product direction, and the crit
 [ImobAudit · P0.7](P07.md#english)
 
 [ImobGuardian · P0.8](P08.md#english)
+
+[ImobProfit · P0.9](P09.md#english)
