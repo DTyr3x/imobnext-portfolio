@@ -61,3 +61,5 @@ Diego Rocha é o proprietário. Ele conduz o planejamento, a direção e os crit
 [ImobCore · P1.1](P11.md)
 
 [ImobConnect · P1.2](P12.md)
+
+[Consolidação do MVP · P1.3](P13.md)

@@ -61,3 +61,5 @@ Diego Rocha owns the project and leads planning, product direction, and the crit
 [ImobCore · P1.1](P11.md#english)
 
 [ImobConnect · P1.2](P12.md#english)
+
+[MVP consolidation · P1.3](P13.md#english)

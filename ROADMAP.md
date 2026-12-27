@@ -11,7 +11,7 @@
 | P1.0   | Diagnósticos e resultados             | Diagnostics and outcomes         |
 | P1.1   | Fundação SaaS local                   | Local SaaS foundation            |
 | P1.2   | Importação assistida de planilhas     | Guided spreadsheet import        |
-| P1.3   | Validação da demonstração             | Commercial demo validation       |
+| P1.3   | Candidata integrada do MVP            | Integrated MVP candidate         |
 | P2.0   | Apresentação de piloto                | Pilot presentation               |
 | P2.1   | Validação de mercado                  | Market validation                |
 | P2.2   | Definição comercial do produto        | Commercial product definition    |
@@ -49,3 +49,7 @@ Acesso e isolamento de carteiras fictícias em ambiente local. / Authenticated a
 ## P1.2 — ImobConnect
 
 Importação local de planilhas fictícias com revisão e confirmação. / Local import of fictional spreadsheets with review and confirmation. [Estudo de caso / Case study](P12.md)
+
+## P1.3 — Consolidação do MVP / MVP consolidation
+
+Jornada integrada com carteira fictícia, do arquivo ao resultado demonstrado. / Integrated journey using fictional records, from file import to a documented result. [Estudo de caso / Case study](P13.md)
