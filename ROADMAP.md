@@ -10,7 +10,7 @@
 | P0.5   | Demonstração comercial                | Commercial walkthrough           |
 | P1.0   | Diagnósticos e resultados             | Diagnostics and outcomes         |
 | P1.1   | Fundação SaaS local                   | Local SaaS foundation            |
-| P1.2   | Avaliação de integrações autorizadas  | Authorized integration review    |
+| P1.2   | Importação assistida de planilhas     | Guided spreadsheet import        |
 | P1.3   | Validação da demonstração             | Commercial demo validation       |
 | P2.0   | Apresentação de piloto                | Pilot presentation               |
 | P2.1   | Validação de mercado                  | Market validation                |
@@ -45,3 +45,7 @@ Central de ações e medição de resultados com dados fictícios. / Action queu
 ## P1.1 — ImobCore
 
 Acesso e isolamento de carteiras fictícias em ambiente local. / Authenticated access and isolation between fictional local workspaces. [Estudo de caso / Case study](P11.md)
+
+## P1.2 — ImobConnect
+
+Importação local de planilhas fictícias com revisão e confirmação. / Local import of fictional spreadsheets with review and confirmation. [Estudo de caso / Case study](P12.md)
